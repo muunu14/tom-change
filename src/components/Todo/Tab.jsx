@@ -1,20 +1,45 @@
 import React from "react";
 
-export const Tab = (tasks, onToggle) => {
+const curryFunction = () => () => "";
+
+// const Home = () => {
+//   const filter = ["all", "active", "completed"];
+
+//   const handleClick = (event) => {
+//     console.log(event.currentTarget.id);
+//   };
+//   return (
+//     <div>
+//       {filter.map((value) => (
+//         <button id={value} onClick={handleClick}>
+//           {value}
+//         </button>
+//       ))}
+//     </div>
+//   );
+// };
+
+export const Tab = ({ setFilter, filter: filterState }) => {
+  const filter = ["All", "Active", "Completed"];
+
+  const handleClick = (event) => {
+    setFilter(event.currentTarget.id);
+  };
   return (
-    <div className="w-[345px] h-[32px] flex flex-row gap-[6px] text-[12px] font-normal">
-      <button className="w-[38px] h-[32px] rounded-[6px] text-white felx items-center justify-center bg-[#3C82F6]">
-        All
-      </button>
-      <button
-        className="w-[60px] h-[32px] rounded-[6px] text-[#363636] felx items-center justify-center bg-[#F3F4F6]"
-        onClick={() => onToggle(tasks.id)}
-      >
-        Active
-      </button>
-      <button className="w-[87px] h-[32px] rounded-[6px] text-[#363636] felx items-center justify-center bg-[#F3F4F6]">
-        Completed
-      </button>
+    <div className="flex flex-row gap-[6px] ">
+      {filter.map((value) => (
+        <button
+          className="w-auto h-[32px] px-2 bg-[#F3F4F6] rounded-md flex items-center justify-center text-[12px] text-[#363636] cursor-pointer"
+          id={value}
+          onClick={handleClick}
+          style={{
+            backgroundColor: value === filterState ? "#3C82F6" : "#F3F4F6",
+            color: value === filterState ? "#FFFFFF" : "#363636",
+          }}
+        >
+          {value}
+        </button>
+      ))}
     </div>
   );
 };

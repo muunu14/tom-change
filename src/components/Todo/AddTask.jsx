@@ -6,7 +6,6 @@ export const AddTask = ({ onAdd }) => {
   const handleChange = (event) => {
     setInputValue(event.target.value);
   };
-
   const handleSubmit = () => {
     if (!inputValue.trim()) return;
     onAdd(inputValue);
@@ -27,11 +26,11 @@ export const AddTask = ({ onAdd }) => {
         value={inputValue}
         onChange={handleChange}
         onKeyDown={handleKeyDown}
-        placeholder="Enter task..."
+        placeholder="Add a new task..."
       />
 
       <button
-        className="bg-[#3C82F6] text-white rounded-[6px] w-[59px] h-[40px]"
+        className="bg-[#3C82F6] text-white rounded-[6px] w-[59px] h-[40px] cursor-pointer"
         onClick={handleSubmit}
       >
         Add
