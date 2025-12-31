@@ -53,15 +53,13 @@ export const Home = () => {
             onDelete={deleteTask}
             onToggle={toggleTask}
           />
-          <Container />
+          <Container filteredTaskValue={filteredTaks} />
           <Info
             tasks={tasks}
             filteredTasks={doneTasks}
             onClear={clearCompletedTasks}
           />
           <Footer />
-
-          {/* {todoList.map} */}
         </div>
       </div>
     </div>

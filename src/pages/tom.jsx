@@ -10,7 +10,7 @@ import { Footer } from "@/components/TomPortfolio/Footer";
 
 export const Home = () => {
   return (
-    <div className="w-full flex flex-col">
+    <div className="flex flex-col">
       <Header />
       <Hero />
       <About />
@@ -22,5 +22,4 @@ export const Home = () => {
     </div>
   );
 };
-
 export default Home;

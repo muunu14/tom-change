@@ -3,14 +3,14 @@ import React from "react";
 export const Experience = () => {
   return (
     <div className="w-full h-[1140px] pt-24 pr-20 pb-24 pl-20 flex items-center justify-center bg-[#111827] max-sm:w-full max-sm:h-[1308px] max-sm:pt-14 max-sm:pr-4 max-sm:pb-14 max-sm:pl-4">
-      <div className="w-[1280px] h-[948px] pr-8 pl-8 flex flex-col gap-12 items-center max-sm:w-[343px] max-sm:h-[1180px] max-sm:flex max-sm:flex-col max-sm:gap-10 ">
-        <div className="w-[1216px] h-[72px] flex flex-col gap-4 items-center max-sm:gap-6  ">
-          <div className="w-[1216px] h-[28px] flex items-center justify-center ">
-            <div className="w-[115px] h-[28px] rounded-xl pt-1 pr-5 pb-1 pl-5 bg-[#374151] text-[14px] text-[#D1D5DB] font-medium ">
+      <div className="h-[948px] pr-8 pl-8 flex flex-col gap-12 items-center max-sm:w-[343px] max-sm:h-[1180px] max-sm:flex max-sm:flex-col max-sm:gap-10 ">
+        <div className=" h-[72px] flex flex-col gap-4 items-center max-sm:gap-6  ">
+          <div className="h-[28px] flex items-center justify-center ">
+            <div className="w-[115px] h-[28px] rounded-xl pt-1 pr-5 pb-1 pl-5 bg-[#374151] text-[14px] text-[#D1D5DB] font-medium max-sm:w-auto ">
               Experience
             </div>
           </div>
-          <div className="w-[1216px] h-[28px] flex items-center justify-center">
+          <div className=" h-[28px] flex items-center justify-center">
             <div className="w-[576px] h-[28px] font-normal text-[20px] text-[#D1D5DB] flex items-center justify-center max-sm:w-[343px] max-sm:h-[56px] max-sm:text-center ">
               Here is a quick summary of my most recent experiences:
             </div>

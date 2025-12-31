@@ -3,14 +3,14 @@ import React from "react";
 export const Contact = () => {
   return (
     <div className="w-full h-[560px] flex items-center justify-center pt-24 pr-20 pb-24 pl-20 bg-[#030712] max-sm:w-full max-sm:h-[472px] max-sm:pt-14 max-sm:pr-4 max-sm:pb-14 max-sm:pl-4">
-      <div className="w-[1280px] h-[368px] pr-8 pl-8 flex flex-col gap-12  items-center max-sm:w-[343px] max-sm:h-[344px] max-sm:flex max-sm:flex-col max-sm:gap-6  ">
-        <div className="w-[1216px] h-[100px] flex flex-col gap-4 max-sm:gap-10 ">
-          <div className="w-[1216px] h-[28px] flex items-center justify-center ">
-            <div className="w-[122px] h-[28px] rounded-xl pt-1 pr-5 pb-1 pl-5 bg-[#374151] flex items-center justify-center font-medium text-[14px] text-[#D1D5DB] ">
+      <div className="w-[1280px] h-[368px] pr-8 pl-8 flex flex-col gap-12  items-center max-sm:w-auto max-sm:h-[344px] max-sm:flex max-sm:flex-col max-sm:gap-6  ">
+        <div className="w-[1216px] h-[100px] flex flex-col gap-4 max-sm:gap-10 max-sm:w-auto ">
+          <div className="w-[1216px] h-[28px] flex items-center justify-center max-sm:w-auto">
+            <div className="w-[122px] h-[28px] rounded-xl pt-1 pr-5 pb-1 pl-5 bg-[#374151] flex items-center justify-center font-medium text-[14px] text-[#D1D5DB] max-sm:w-auto">
               Get in touch
             </div>
           </div>
-          <div className="w-[1216px] h-[56px] flex items-center justify-center">
+          <div className="w-[1216px] h-[56px] flex items-center justify-center max-sm:w-auto">
             <div className="w-[576px] h-[56px] font-normal text-[20px] text-[#D1D5DB] flex items-center justify-center text-center max-sm:w-[343px] max-sm:h-[112px] max-sm:text-center">
               What’s next? Feel free to reach out to me if you're looking for a
               developer, have a query, or simply want to connect.

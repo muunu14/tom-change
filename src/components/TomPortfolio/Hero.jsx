@@ -16,27 +16,27 @@ export const Hero = () => {
             continue to find joy in crafting innovative solutions and designs.
           </p>
         </div>
-        <div className="w-[600px] h-[56px] flex flex-col gap-2 max-sm:w-full max-sm:h-[56px] ">
-          <div className="w-[600px] h-[24px] flex flex-row gap-2">
+        <div className=" h-[56px] flex flex-col gap-2 max-sm:w-full max-sm:h-[56px] ">
+          <div className=" h-[24px] flex flex-row gap-2">
             <img src="Icon.png" alt="" />
             <p className="w-[190px] h-[24px] font-normal text-[16px] text-[#D1D5DB]">
               Ulaanbaatar, Mongolia
             </p>
           </div>
-          <div className="w-[600px] h-[24px] flex flex-row gap-2">
+          <div className="h-[24px] flex flex-row gap-2">
             <img src="Icon2.png" alt="" />
-            <p className="w-[600px] h-[24px] font-normal text-[16px] text-[#D1D5DB]">
+            <p className=" h-[24px] font-normal text-[16px] text-[#D1D5DB]">
               Available for new projects
             </p>
           </div>
         </div>
-        <div className="w-[600px] h-[36px] flex flex-row gap-4 items-center">
+        <div className=" h-[36px] flex flex-row gap-4 items-center">
           <img src="Icon Button1.png" alt="" />
           <img className="w-[24px] h-[24px]" src="Icon3.png" alt="" />
           <img src="Icon Button2.png" alt="" />
         </div>
       </div>
-      <div className="w-[600px] h-[365px] flex justify-end items-end max-sm:w-full max-sm:h-[300px] max-sm:flex max-sm:items-center max-sm:justify-center max-sm:mt-[64px]">
+      <div className=" h-[365px] flex justify-end items-end max-sm:w-full max-sm:h-[300px] max-sm:flex max-sm:items-center max-sm:justify-center max-sm:mt-[64px]">
         <img src="Pic Container.png" alt="" />
       </div>
     </div>
