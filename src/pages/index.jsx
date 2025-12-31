@@ -53,7 +53,7 @@ export const Home = () => {
             onDelete={deleteTask}
             onToggle={toggleTask}
           />
-          <Container filteredTaskValue={filteredTaks} />
+          <Container tasks={tasks} />
           <Info
             tasks={tasks}
             filteredTasks={doneTasks}
