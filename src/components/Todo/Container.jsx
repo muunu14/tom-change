@@ -6,6 +6,7 @@ export const Container = () => {
       <span className="text-[14px] font-normal text-[#6B7280] text-center">
         No tasks yet. Add one above!
       </span>
+      <span></span>
     </div>
   );
 };
